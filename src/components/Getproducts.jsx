@@ -43,14 +43,14 @@ const Getproducts = () => {
                     {/* image goes here  */}
                     <img src={imagepath + singleproduct.product_photo} alt="" style={{height:"250px"}} />
                     {/* cardbody goes here   */}
-                    <div className="card-body">
+                    <div className="card-body quintessential-regular">
                         {/* products name goes here   */}
                             <h1>{singleproduct.product_name}</h1>
                        
                         {/* product description goes here  */}
                         <p >{singleproduct.product_description}</p>
                         {/* product cost goes here  */}
-                        <b className='text-success'>${singleproduct.product_cost}</b><br />
+                        <b className='text-success quintessential-regular'>${singleproduct.product_cost}</b><br />
                         {/* product purchase goes here  */}
                         <button className='btn btn-danger w-100' onClick={()=>navigate("makepayment",{state :{singleproduct}})} >purchase now </button>
 

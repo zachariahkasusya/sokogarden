@@ -12,8 +12,8 @@ function App() {
     <BrowserRouter>
 
       <div className="App">
-        <header className="App-header">
-          <h1>welcome to soko garden </h1>
+        <header className="App-header quintessential-regular " >
+          <h1 >welcome to soko garden </h1>
         </header>
         <nav>
           <Link to="/signup" className='btn btn-dark m-2'>signup</Link>
